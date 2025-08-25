@@ -1,0 +1,287 @@
+{
+  "analysis_metadata": {
+    "proyecto": "[proyecto-name]",
+    "archivo_contenido": "[archivo-analizado]",
+    "fecha_analisis": "[YYYY-MM-DD]",
+    "nivel_analisis": "[basic/deep/competitor]",
+    "keywords_objetivo": ["[keyword1]", "[keyword2]", "[keyword3]"],
+    "version_metodologia": "v1.0"
+  },
+
+  "content_score": {
+    "total_score": 0.0,
+    "grade": "[A+/A/B+/B/C/D]",
+    "percentile_vs_competencia": 0,
+    "posicion_estimada": "[X-Y]",
+    "breakdown": {
+      "keyword_optimization": {
+        "score": 0.0,
+        "max_score": 30,
+        "percentage": 0.0
+      },
+      "entity_coverage": {
+        "score": 0.0,
+        "max_score": 25,
+        "percentage": 0.0
+      },
+      "semantic_coherence": {
+        "score": 0.0,
+        "max_score": 20,
+        "percentage": 0.0
+      },
+      "content_quality": {
+        "score": 0.0,
+        "max_score": 15,
+        "percentage": 0.0
+      },
+      "competitive_advantage": {
+        "score": 0.0,
+        "max_score": 10,
+        "percentage": 0.0
+      }
+    }
+  },
+
+  "keyword_analysis": {
+    "keyword_principal": {
+      "keyword": "[keyword]",
+      "densidad_actual": 0.0,
+      "densidad_optima": "[1.0-1.8%]",
+      "menciones_exactas": 0,
+      "menciones_variaciones": 0,
+      "score": 0.0,
+      "status": "[optimal/low/high/overstuffed]",
+      "distribución_secciones": {
+        "h1": false,
+        "introduccion": false,
+        "h2_principales": [],
+        "conclusion": false
+      }
+    },
+    "keywords_secundarias": [
+      {
+        "keyword": "[keyword]",
+        "densidad_actual": 0.0,
+        "densidad_optima": "[0.5-1.2%]",
+        "score": 0.0,
+        "status": "[optimal/low/high]"
+      }
+    ],
+    "lsi_keywords": {
+      "presentes": ["[lsi1]", "[lsi2]"],
+      "faltantes": ["[lsi3]", "[lsi4]"],
+      "score": 0.0
+    },
+    "distribucion_score": 0.0,
+    "naturalidad_score": 0.0
+  },
+
+  "entity_analysis": {
+    "cobertura_criticas": {
+      "entidades_requeridas": 0,
+      "entidades_presentes": 0,
+      "porcentaje_cobertura": 0.0,
+      "score": 0.0
+    },
+    "entidades_criticas": [
+      {
+        "entidad": "[nombre-entidad]",
+        "competencia_usage": 0.0,
+        "presente": false,
+        "menciones": 0,
+        "contexto_calidad": "[good/poor/n/a]",
+        "integracion": "[natural/forced/n/a]",
+        "prioridad": "[critical/high/medium/low]"
+      }
+    ],
+    "distribucion_autoridad": {
+      "high_authority": {
+        "count": 0,
+        "percentage": 0.0,
+        "ideal_percentage": 40
+      },
+      "medium_authority": {
+        "count": 0,
+        "percentage": 0.0,
+        "ideal_percentage": 35
+      },
+      "low_authority": {
+        "count": 0,
+        "percentage": 0.0,
+        "ideal_percentage": 25
+      }
+    },
+    "authority_distribution_score": 0.0,
+    "cooccurrence_patterns": [
+      {
+        "entidades": ["[entidad1]", "[entidad2]"],
+        "frequencia_juntas": 0,
+        "competencia_pattern": "[si/no]"
+      }
+    ]
+  },
+
+  "semantic_coherence": {
+    "coherencia_intersecciones": {
+      "score_promedio": 0.0,
+      "transiciones": [
+        {
+          "from_section": "[seccion1]",
+          "to_section": "[seccion2]",
+          "cosine_similarity": 0.0,
+          "status": "[optimal/low/high]"
+        }
+      ]
+    },
+    "alineacion_intent": {
+      "intent_detectado": "[informacional/comercial/transaccional]",
+      "senales_presentes": 0,
+      "senales_requeridas": 0,
+      "score": 0.0
+    },
+    "customer_journey_alignment": {
+      "stage": "[awareness/consideration/decision]",
+      "alignment_score": 0.0
+    },
+    "topic_depth": {
+      "subtemas_cubiertos": 0,
+      "subtemas_esperados": 0,
+      "depth_score": 0.0
+    }
+  },
+
+  "content_quality": {
+    "entropia_analysis": {
+      "entropia_global": 0.0,
+      "entropia_status": "[optimal/low/high]",
+      "secciones": [
+        {
+          "seccion": "[nombre-seccion]",
+          "entropia": 0.0,
+          "rango_optimo": "[X.X-X.X]",
+          "status": "[optimal/low/high]",
+          "diagnostico": "[descripcion-issue]"
+        }
+      ],
+      "overoptimization_detected": [],
+      "thin_content_sections": []
+    },
+    "estructura_readability": {
+      "jerarquia_headings": "[good/poor]",
+      "longitud_paragrafos_promedio": 0,
+      "elementos_visuales_ratio": 0.0,
+      "score": 0.0
+    },
+    "vocabulary_richness": {
+      "unique_words_ratio": 0.0,
+      "semantic_density": 0.0,
+      "score": 0.0
+    }
+  },
+
+  "competitive_analysis": {
+    "gaps_identificados": [
+      {
+        "gap": "[descripcion-gap]",
+        "competidores_lo_tienen": 0,
+        "nosotros_lo_cubrimos": false,
+        "impacto_estimado": 0.0
+      }
+    ],
+    "elementos_unicos": {
+      "porcentaje_contenido_unico": 0.0,
+      "elementos_diferenciadores": ["[elemento1]", "[elemento2]"],
+      "score": 0.0
+    },
+    "benchmarking": {
+      "competidores_analizados": [
+        {
+          "posicion": 1,
+          "dominio": "[dominio]",
+          "content_score_estimado": 0.0,
+          "entity_coverage": 0.0,
+          "entropia_promedio": 0.0
+        }
+      ]
+    }
+  },
+
+  "alertas_criticas": {
+    "alta_prioridad": [
+      {
+        "tipo": "[keyword_stuffing/missing_entities/low_entropy]",
+        "descripcion": "[descripcion-alert]",
+        "ubicacion": "[seccion-afectada]",
+        "impacto_score": 0.0,
+        "accion_recomendada": "[accion-especifica]"
+      }
+    ],
+    "media_prioridad": [],
+    "baja_prioridad": []
+  },
+
+  "recomendaciones_mejora": {
+    "quick_wins": [
+      {
+        "accion": "[descripcion-accion]",
+        "tiempo_estimado": "[5-15 minutos]",
+        "impacto_score": 0.0,
+        "prioridad": "high"
+      }
+    ],
+    "mejoras_medio_plazo": [
+      {
+        "accion": "[descripcion-accion]",
+        "tiempo_estimado": "[30-60 minutos]",
+        "impacto_score": 0.0,
+        "prioridad": "medium"
+      }
+    ],
+    "mejoras_estrategicas": [
+      {
+        "accion": "[descripcion-accion]",
+        "tiempo_estimado": "[1-3 horas]",
+        "impacto_score": 0.0,
+        "prioridad": "low"
+      }
+    ]
+  },
+
+  "prediccion_rendimiento": {
+    "ranking_potential": {
+      "posicion_estimada": "[X-Y]",
+      "confianza_prediccion": 0.0,
+      "factores_riesgo": ["[factor1]", "[factor2]"]
+    },
+    "trafico_organico": {
+      "ctr_estimado": "[X.X-X.X%]",
+      "visitas_potenciales": "[XX-XX/mes]",
+      "valor_trafico": "[valor-estimado]"
+    },
+    "timeline_resultados": {
+      "mejoras_rapidas": "2-4 semanas",
+      "ranking_objetivo": "3-6 meses",
+      "madurez_completa": "6-12 meses"
+    }
+  },
+
+  "proximos_pasos": {
+    "accion_inmediata": "/content-improve [archivo] [analysis] quick",
+    "roadmap": [
+      {
+        "timeframe": "Semana 1-2",
+        "acciones": ["[accion1]", "[accion2]"]
+      },
+      {
+        "timeframe": "Semana 3-4", 
+        "acciones": ["[accion3]", "[accion4]"]
+      }
+    ],
+    "metricas_monitorizar": [
+      "Posición keyword principal",
+      "CTR Search Console",
+      "Tiempo en página",
+      "Bounce rate"
+    ]
+  }
+}

@@ -1,0 +1,250 @@
+{
+  "proyecto": "agencia-seo-ecommerce",
+  "tipo_contenido": "landing-page",
+  "fecha_creacion": "2025-08-03",
+  "fuente_investigacion": "agencia-seo-ecommerce-briefing.md",
+  
+  "keyword_data": {
+    "keyword_principal": {
+      "keyword": "agencia seo ecommerce",
+      "volumen": 210,
+      "dificultad": 3,
+      "cpc": 4.85,
+      "intencion": "comercial",
+      "estacionalidad": "Pico marzo-abril (320), valle junio-julio (110)"
+    },
+    "keywords_secundarias": [
+      {"keyword": "seo para e-commerce", "volumen": 320, "dificultad": 6, "relevancia": 98},
+      {"keyword": "agencia ecommerce", "volumen": 590, "dificultad": 36, "relevancia": 85},
+      {"keyword": "agencia e-commerce", "volumen": 480, "dificultad": 13, "relevancia": 88},
+      {"keyword": "consultores ecommerce", "volumen": 260, "dificultad": 0, "relevancia": 82},
+      {"keyword": "agencia tienda online", "volumen": 90, "dificultad": 45, "relevancia": 95},
+      {"keyword": "seo tienda online", "volumen": 90, "dificultad": 49, "relevancia": 92},
+      {"keyword": "agencia shopify", "volumen": 210, "dificultad": 23, "relevancia": 85}
+    ],
+    "volumen_total_cluster": 2680,
+    "potencial_trafico": "4,300-6,400 visitas/mes",
+    "valor_estimado": "18,500-36,000€"
+  },
+
+  "analisis_serp": {
+    "competidores_top": [
+      {
+        "posicion": 1,
+        "dominio": "dobuss.es",
+        "fortalezas": ["Landing específica", "Copy orientado resultados"],
+        "debilidades": ["Falta casos específicos ecommerce", "No pricing visible"],
+        "oportunidad": "Superar con casos reales + precios transparentes"
+      },
+      {
+        "posicion": 2,
+        "dominio": "holapixel.es", 
+        "fortalezas": ["Rating 4.9", "Muy especializada", "Copy convincente"],
+        "debilidades": ["Diseño básico", "Falta diferenciación técnica"],
+        "oportunidad": "Ganar con metodología propia + contenido técnico"
+      },
+      {
+        "posicion": 3,
+        "dominio": "staminamarketing.com",
+        "fortalezas": ["Rating 4.9", "Precio visible (790€)", "Sin permanencias"],
+        "debilidades": ["Poca autoridad de dominio"],
+        "oportunidad": "Superar con autoridad + casos más grandes"
+      }
+    ],
+    "serp_features": ["Organic Results", "Local Pack", "People Also Ask", "Related Searches"],
+    "gap_analysis": [
+      "Metodología propia nombrada específica ecommerce",
+      "Casos sector-específicos por vertical",
+      "Auditoría técnica gratuita herramienta",
+      "Contenido técnico SEO específico ecommerce",
+      "Certificaciones plataformas (Shopify, WooCommerce)"
+    ]
+  },
+
+  "people_also_ask": [
+    "¿Qué incluye el SEO para ecommerce?",
+    "¿Cuánto cuesta el SEO para una tienda online?",
+    "¿Cómo elegir agencia SEO especializada en ecommerce?",
+    "¿Cuánto tardan los resultados SEO en ecommerce?",
+    "¿Qué diferencia hay entre SEO normal y SEO ecommerce?",
+    "¿Cómo optimizar productos para SEO?",
+    "¿Qué es el SEO técnico para ecommerce?"
+  ],
+
+  "audiencia_objetivo": {
+    "perfil_principal": "Propietarios tiendas online B2C",
+    "demograficos": {
+      "edad": "30-50 años",
+      "ubicacion": "España (Madrid, Barcelona, Valencia)",
+      "ingresos": "50K-200K€ anuales facturación ecommerce"
+    },
+    "pain_points": [
+      "Bajo tráfico orgánico en tienda online",
+      "Productos no aparecen en Google",
+      "Competidores superan en rankings",
+      "ROI poco claro en acciones SEO",
+      "Necesidad especialización vs agencias genéricas"
+    ],
+    "customer_journey": {
+      "awareness": "Busca 'agencia seo ecommerce' por primera vez",
+      "consideration": "Compara especialistas vs agencias generales",
+      "decision": "Evalúa casos, precios, metodología y garantías"
+    }
+  },
+
+  "estructura_contenido": {
+    "meta_tags": {
+      "title": "Agencia SEO Ecommerce | Especialistas Tiendas Online | +150% Ventas",
+      "description": "Agencia SEO especializada en ecommerce. Aumentamos ventas de tu tienda online +150%. Metodología RACE-E. Auditoría gratuita en 48h. Certificados Shopify & WooCommerce.",
+      "longitud_objetivo": "3000-4000 palabras"
+    },
+    "headings_estructura": [
+      {
+        "tag": "H1",
+        "texto": "Agencia SEO Ecommerce | Especialistas en Tiendas Online",
+        "keyword": "agencia seo ecommerce"
+      },
+      {
+        "tag": "H2", 
+        "texto": "¿Por qué elegir especialistas en SEO ecommerce?",
+        "keyword": "seo para e-commerce"
+      },
+      {
+        "tag": "H3",
+        "texto": "Metodología RACE-E específica para tiendas online",
+        "keyword": "seo tienda online"
+      },
+      {
+        "tag": "H3",
+        "texto": "Certificados por las principales plataformas",
+        "keyword": "agencia shopify"
+      },
+      {
+        "tag": "H2",
+        "texto": "Servicios SEO ecommerce incluidos", 
+        "keyword": "consultores ecommerce"
+      },
+      {
+        "tag": "H3",
+        "texto": "Auditoría técnica específica ecommerce",
+        "keyword": "seo para e-commerce"
+      },
+      {
+        "tag": "H3",
+        "texto": "Optimización productos y categorías",
+        "keyword": "optimizar productos seo"
+      },
+      {
+        "tag": "H2",
+        "texto": "Casos reales por sector",
+        "keyword": "casos ecommerce"
+      },
+      {
+        "tag": "H2",
+        "texto": "¿Cuánto cuesta el SEO para ecommerce?",
+        "keyword": "coste seo ecommerce",
+        "paa": true
+      },
+      {
+        "tag": "H2",
+        "texto": "Preguntas frecuentes SEO ecommerce",
+        "keyword": "faq seo ecommerce",
+        "paa": true
+      },
+      {
+        "tag": "H2",
+        "texto": "Auditoría gratuita en 48h",
+        "keyword": "auditoria gratuita ecommerce"
+      }
+    ]
+  },
+
+  "estrategia_contenido": {
+    "angulos_diferenciadores": [
+      "Metodología RACE-E para Ecommerce (Relevancia, Autoridad, Conversión, Experiencia, Escalabilidad)",
+      "Especialistas certificados por plataforma (Shopify, WooCommerce, Magento)",
+      "Auditoría técnica gratuita en 48h específica para ecommerce",
+      "ROI garantizado o devolvemos dinero",
+      "Casos reales segmentados por vertical"
+    ],
+    "tono_voz": {
+      "estilo": "Experto técnico + orientado resultados",
+      "caracteristicas": [
+        "Usar métricas concretas (% aumento ventas, ROI)",
+        "Lenguaje técnico pero accesible", 
+        "Enfatizar especialización vs agencias generales",
+        "Casos reales con números específicos"
+      ]
+    },
+    "ctas_estrategicos": [
+      {
+        "ubicacion": "Después H1",
+        "texto": "Auditoría Gratuita en 48h",
+        "tipo": "primary"
+      },
+      {
+        "ubicacion": "Después casos reales", 
+        "texto": "Ver Más Casos de Éxito",
+        "tipo": "secondary"
+      },
+      {
+        "ubicacion": "Después precios",
+        "texto": "Solicitar Propuesta Personalizada", 
+        "tipo": "primary"
+      },
+      {
+        "ubicacion": "Final FAQ",
+        "texto": "Empezar Proyecto SEO",
+        "tipo": "primary"
+      }
+    ]
+  },
+
+  "optimizacion_seo": {
+    "densidad_keywords": {
+      "agencia seo ecommerce": "1.5%",
+      "seo para e-commerce": "1.0%", 
+      "tienda online": "2.0%",
+      "lsi_keywords": ["optimización productos", "conversión ecommerce", "velocidad tienda"]
+    },
+    "schema_markup": {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "Agencia SEO Ecommerce",
+      "serviceType": "SEO para Tiendas Online",
+      "areaServed": "Spain",
+      "audience": {
+        "@type": "Audience", 
+        "audienceType": "Ecommerce Business Owners"
+      }
+    },
+    "enlaces_internos": [
+      {"anchor": "casos éxito ecommerce", "url": "/casos-exito-ecommerce"},
+      {"anchor": "auditoría SEO tienda online", "url": "/auditoria-seo-ecommerce"},
+      {"anchor": "SEO técnico ecommerce", "url": "/seo-tecnico-ecommerce"}
+    ]
+  },
+
+  "faq_automatico": [
+    {
+      "pregunta": "¿Qué incluye el SEO para ecommerce?",
+      "respuesta": "El SEO para ecommerce incluye optimización técnica de la tienda, SEO de productos y categorías, link building sectorial, optimización de velocidad específica para ecommerce, y estrategias de contenido para aumentar conversiones. Nos especializamos en plataformas como Shopify, WooCommerce y Magento."
+    },
+    {
+      "pregunta": "¿Cuánto cuesta el SEO para una tienda online?",
+      "respuesta": "El coste del SEO para ecommerce varía según el tamaño de la tienda y objetivos. Nuestros proyectos van desde 1,500€/mes para pequeñas tiendas hasta 5,000€/mes para grandes ecommerce. Incluimos auditoría gratuita y ROI garantizado."
+    },
+    {
+      "pregunta": "¿Cuánto tardan los resultados SEO en ecommerce?",
+      "respuesta": "Los primeros resultados SEO en ecommerce se ven entre 3-6 meses. Mejoras técnicas y de velocidad son inmediatas. El posicionamiento de productos puede tardar 4-8 meses dependiendo de la competencia. Garantizamos mejoras measurables en 90 días."
+    }
+  ],
+
+  "roi_projection": {
+    "trafico_esperado": "4,300-6,400 visitas/mes",
+    "conversion_rate": "3-5%",
+    "leads_mensuales": "130-320 leads", 
+    "valor_proyecto_promedio": "1,500-5,000€",
+    "revenue_potencial": "195,000-1,600,000€/mes"
+  }
+}

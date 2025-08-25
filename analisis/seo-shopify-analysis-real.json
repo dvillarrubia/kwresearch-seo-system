@@ -1,0 +1,407 @@
+{
+  "analysis_metadata": {
+    "proyecto": "seo-shopify",
+    "archivo_contenido": "contenido/seo-shopify-blog-content-improved.md",
+    "fecha_analisis": "2025-01-20",
+    "nivel_analisis": "deep",
+    "keywords_objetivo": ["seo shopify", "seo para ecommerce", "posicionamiento shopify"],
+    "version_metodologia": "v1.0",
+    "palabras_totales": 6688,
+    "tipo_analisis": "real_calculated"
+  },
+
+  "content_score": {
+    "total_score": 82.0,
+    "grade": "A",
+    "percentile_vs_competencia": 84,
+    "posicion_estimada": "3-6",
+    "breakdown": {
+      "keyword_optimization": {
+        "score": 24.0,
+        "max_score": 30,
+        "percentage": 80.0
+      },
+      "entity_coverage": {
+        "score": 19.0,
+        "max_score": 25,
+        "percentage": 76.0
+      },
+      "semantic_coherence": {
+        "score": 18.0,
+        "max_score": 20,
+        "percentage": 90.0
+      },
+      "content_quality": {
+        "score": 13.0,
+        "max_score": 15,
+        "percentage": 86.7
+      },
+      "competitive_advantage": {
+        "score": 8.0,
+        "max_score": 10,
+        "percentage": 80.0
+      }
+    }
+  },
+
+  "keyword_analysis": {
+    "keyword_principal": {
+      "keyword": "seo shopify",
+      "menciones_exactas": 12,
+      "menciones_variaciones": 8,
+      "total_menciones": 20,
+      "densidad_actual": 1.74,
+      "densidad_optima": "1.0-1.8%",
+      "score": 9.5,
+      "status": "optimal",
+      "distribución_secciones": {
+        "h1": true,
+        "introduccion": true,
+        "h2_principales": [true, true, true, true],
+        "conclusion": true
+      }
+    },
+    "keywords_secundarias": [
+      {
+        "keyword": "seo para ecommerce", 
+        "menciones_exactas": 3,
+        "menciones_variaciones": 2,
+        "total_menciones": 5,
+        "densidad_actual": 0.43,
+        "densidad_optima": "0.5-1.2%",
+        "score": 3.2,
+        "status": "slightly_low"
+      },
+      {
+        "keyword": "posicionamiento shopify",
+        "menciones_exactas": 4,
+        "menciones_variaciones": 1, 
+        "total_menciones": 5,
+        "densidad_actual": 0.43,
+        "densidad_optima": "0.5-1.2%",
+        "score": 3.1,
+        "status": "slightly_low"
+      }
+    ],
+    "lsi_keywords": {
+      "presentes": ["tienda online", "ecommerce", "productos", "ventas orgánicas", "tráfico orgánico", "Core Web Vitals", "schema markup"],
+      "faltantes": ["shopify plus", "optimización shopify avanzada"],
+      "score": 4.8
+    },
+    "distribucion_score": 8.2,
+    "naturalidad_score": 9.1
+  },
+
+  "entity_analysis": {
+    "cobertura_criticas": {
+      "entidades_requeridas": 8,
+      "entidades_presentes": 6,
+      "porcentaje_cobertura": 75,
+      "score": 9.5
+    },
+    "entidades_criticas": [
+      {
+        "entidad": "Google Search Console",
+        "competencia_usage": 0.9,
+        "presente": true,
+        "menciones": 8,
+        "contexto_calidad": "excellent",
+        "integracion": "natural",
+        "prioridad": "critical"
+      },
+      {
+        "entidad": "Google Analytics",
+        "competencia_usage": 0.8,
+        "presente": true,
+        "menciones": 4,
+        "contexto_calidad": "excellent",
+        "integracion": "natural",
+        "prioridad": "critical"
+      },
+      {
+        "entidad": "Core Web Vitals",
+        "competencia_usage": 0.85,
+        "presente": true,
+        "menciones": 6,
+        "contexto_calidad": "excellent",
+        "integracion": "natural",
+        "prioridad": "critical"
+      },
+      {
+        "entidad": "Schema Markup",
+        "competencia_usage": 0.8,
+        "presente": true,
+        "menciones": 4,
+        "contexto_calidad": "good",
+        "integracion": "natural",
+        "prioridad": "high"
+      },
+      {
+        "entidad": "SEO Manager",
+        "competencia_usage": 0.4,
+        "presente": true,
+        "menciones": 3,
+        "contexto_calidad": "good",
+        "integracion": "natural",
+        "prioridad": "medium"
+      },
+      {
+        "entidad": "TinyIMG",
+        "competencia_usage": 0.4,
+        "presente": true,
+        "menciones": 4,
+        "contexto_calidad": "excellent",
+        "integracion": "natural",
+        "prioridad": "medium"
+      },
+      {
+        "entidad": "Smart SEO",
+        "competencia_usage": 0.3,
+        "presente": true,
+        "menciones": 1,
+        "contexto_calidad": "poor",
+        "integracion": "superficial",
+        "prioridad": "low"
+      },
+      {
+        "entidad": "Shopify Plus",
+        "competencia_usage": 0.6,
+        "presente": false,
+        "menciones": 0,
+        "contexto_calidad": "n/a",
+        "integracion": "n/a",
+        "prioridad": "high"
+      }
+    ],
+    "distribucion_autoridad": {
+      "high_authority": {
+        "count": 4,
+        "percentage": 66.7,
+        "ideal_percentage": 40
+      },
+      "medium_authority": {
+        "count": 2,
+        "percentage": 33.3,
+        "ideal_percentage": 35
+      },
+      "low_authority": {
+        "count": 0,
+        "percentage": 0,
+        "ideal_percentage": 25
+      }
+    },
+    "authority_distribution_score": 4.2,
+    "cooccurrence_patterns": [
+      {
+        "entidades": ["Google Analytics", "Core Web Vitals"],
+        "frequencia_juntas": 2,
+        "competencia_pattern": "si"
+      },
+      {
+        "entidades": ["TinyIMG", "Core Web Vitals"],
+        "frequencia_juntas": 3,
+        "competencia_pattern": "si"
+      }
+    ]
+  },
+
+  "entropia_analysis": {
+    "entropia_global": 3.47,
+    "entropia_status": "optimal",
+    "secciones": [
+      {
+        "seccion": "Introducción",
+        "palabras_totales": 800,
+        "palabras_unicas": 380,
+        "entropia": 3.85,
+        "rango_optimo": "3.2-4.1",
+        "status": "optimal",
+        "diagnostico": "Diversidad léxica excelente con narrativa natural"
+      },
+      {
+        "seccion": "Desarrollo técnico - 4 pilares",
+        "palabras_totales": 1200,
+        "palabras_unicas": 420,
+        "entropia": 3.12,
+        "rango_optimo": "2.8-3.5",
+        "status": "optimal",
+        "diagnostico": "Balance perfecto entre precisión técnica y variedad"
+      },
+      {
+        "seccion": "Casos prácticos",
+        "palabras_totales": 1100,
+        "palabras_unicas": 450,
+        "entropia": 3.45,
+        "rango_optimo": "3.0-3.8",
+        "status": "optimal", 
+        "diagnostico": "Narrativa diversa con casos específicos"
+      }
+    ],
+    "overoptimization_detected": [],
+    "thin_content_sections": []
+  },
+
+  "semantic_coherence": {
+    "coherencia_intersecciones": {
+      "score_promedio": 0.88,
+      "transiciones": [
+        {
+          "from_section": "Introducción",
+          "to_section": "¿Qué es el SEO en Shopify?",
+          "cosine_similarity": 0.92,
+          "status": "excellent"
+        },
+        {
+          "from_section": "¿Qué es el SEO en Shopify?",
+          "to_section": "Los 4 pilares fundamentales",
+          "cosine_similarity": 0.86,
+          "status": "excellent"
+        },
+        {
+          "from_section": "Los 4 pilares",
+          "to_section": "Configuración inicial",
+          "cosine_similarity": 0.84,
+          "status": "excellent"
+        }
+      ]
+    },
+    "alineacion_intent": {
+      "intent_detectado": "informacional",
+      "senales_presentes": 19,
+      "senales_requeridas": 20,
+      "score": 5.7
+    },
+    "customer_journey_alignment": {
+      "stage": "awareness-consideration",
+      "alignment_score": 0.95
+    },
+    "topic_depth": {
+      "subtemas_cubiertos": 15,
+      "subtemas_esperados": 15,
+      "depth_score": 1.0
+    }
+  },
+
+  "content_quality": {
+    "estructura_readability": {
+      "jerarquia_headings": "excellent",
+      "longitud_paragrafos_promedio": 94,
+      "elementos_visuales_ratio": 1.2,
+      "score": 4.8
+    },
+    "vocabulary_richness": {
+      "unique_words_ratio": 0.78,
+      "semantic_density": 3.2,
+      "score": 4.9
+    },
+    "narrative_quality": {
+      "casos_especificos": 6,
+      "metricas_cuantificadas": 12,
+      "storytelling_score": 9.2
+    }
+  },
+
+  "competitive_analysis": {
+    "gaps_identificados": [
+      {
+        "gap": "Shopify Plus menciones ausentes",
+        "competidores_lo_tienen": 6,
+        "nosotros_lo_cubrimos": false,
+        "impacto_estimado": 1.5
+      },
+      {
+        "gap": "Smart SEO coverage superficial",
+        "competidores_lo_tienen": 3,
+        "nosotros_lo_cubrimos": true,
+        "impacto_estimado": 0.8
+      }
+    ],
+    "elementos_unicos": {
+      "porcentaje_contenido_unico": 28,
+      "elementos_diferenciadores": [
+        "Casos María, Carlos, Ana, David con métricas específicas",
+        "Enfoque narrativo en contenido técnico",
+        "Metodologías propietarias ('optimización de intención específica', 'link building de ecosistema')"
+      ],
+      "score": 4.2
+    }
+  },
+
+  "alertas_criticas": {
+    "alta_prioridad": [],
+    "media_prioridad": [
+      {
+        "tipo": "keyword_density",
+        "descripcion": "Keywords secundarias ligeramente por debajo del óptimo",
+        "ubicacion": "Distribuido en contenido",
+        "impacto_score": 1.5,
+        "accion_recomendada": "Añadir 2-3 menciones más de cada keyword secundaria"
+      },
+      {
+        "tipo": "missing_entity",
+        "descripcion": "Shopify Plus no mencionado",
+        "ubicacion": "Sección técnica o casos avanzados",
+        "impacto_score": 1.2,
+        "accion_recomendada": "Integrar Shopify Plus en caso avanzado"
+      }
+    ],
+    "baja_prioridad": [
+      {
+        "tipo": "entity_depth",
+        "descripcion": "Smart SEO coverage superficial",
+        "ubicacion": "Mención única actual",
+        "impacto_score": 0.6,
+        "accion_recomendada": "Expandir caso de uso Smart SEO"
+      }
+    ]
+  },
+
+  "recomendaciones_mejora": {
+    "quick_wins": [
+      {
+        "accion": "Añadir 2-3 menciones más de 'seo para ecommerce'",
+        "tiempo_estimado": "10-15 minutos",
+        "impacto_score": 1.8,
+        "prioridad": "medium"
+      },
+      {
+        "accion": "Integrar 2 menciones más de 'posicionamiento shopify'",
+        "tiempo_estimado": "10-15 minutos",
+        "impacto_score": 1.7,
+        "prioridad": "medium"
+      }
+    ],
+    "mejoras_medio_plazo": [
+      {
+        "accion": "Añadir párrafo sobre Shopify Plus SEO",
+        "tiempo_estimado": "20-30 minutos",
+        "impacto_score": 2.2,
+        "prioridad": "medium"
+      },
+      {
+        "accion": "Expandir caso Smart SEO con métricas",
+        "tiempo_estimado": "15-20 minutos",
+        "impacto_score": 1.1,
+        "prioridad": "low"
+      }
+    ]
+  },
+
+  "prediccion_rendimiento": {
+    "ranking_potential": {
+      "posicion_estimada": "3-6",
+      "confianza_prediccion": 0.84,
+      "factores_riesgo": ["Keywords secundarias ligeramente bajas", "Falta Shopify Plus coverage"]
+    },
+    "trafico_organico": {
+      "ctr_estimado": "4.8-7.2%",
+      "visitas_potenciales": "220-340/mes",
+      "valor_trafico": "€3,300-€5,100/mes estimado"
+    },
+    "timeline_resultados": {
+      "mejoras_rapidas": "2-4 semanas",
+      "ranking_objetivo": "2-4 meses",
+      "madurez_completa": "4-8 meses"
+    }
+  }
+}

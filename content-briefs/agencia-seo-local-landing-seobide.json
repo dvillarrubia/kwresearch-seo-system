@@ -1,0 +1,421 @@
+{
+  "proyecto": "Landing Page Agencia SEO Local - Seobide",
+  "fecha_creacion": "2 de Agosto 2025",
+  "tipo_contenido": "landing-page",
+  "keyword_principal": "agencia seo local",
+  "volume_busqueda": 880,
+  "dificultad_keyword": 15,
+  "cpc_promedio": "3.32€",
+  "intencion_busqueda": "comercial",
+  
+  "keywords_secundarias": [
+    {
+      "keyword": "agencia seo madrid",
+      "volume": 3600,
+      "dificultad": 57,
+      "intencion": "comercial",
+      "prioridad": "alta"
+    },
+    {
+      "keyword": "posicionamiento seo local",
+      "volume": 720,
+      "dificultad": 75,
+      "intencion": "comercial",
+      "prioridad": "alta"
+    },
+    {
+      "keyword": "consultor seo",
+      "volume": 5400,
+      "dificultad": 19,
+      "intencion": "navegacional",
+      "prioridad": "media"
+    },
+    {
+      "keyword": "agencia posicionamiento seo",
+      "volume": 880,
+      "dificultad": 75,
+      "intencion": "navegacional",
+      "prioridad": "alta"
+    }
+  ],
+  
+  "keywords_por_intencion": {
+    "informacionales": [
+      {
+        "keyword": "seo posicionamiento web",
+        "volume": 1000,
+        "uso": "Blog posts educativos, contenido top-funnel"
+      },
+      {
+        "keyword": "curso seo",
+        "volume": 1000,
+        "uso": "Guías y tutoriales"
+      }
+    ],
+    "comerciales": [
+      {
+        "keyword": "agencia seo madrid", 
+        "volume": 3600,
+        "uso": "Páginas de servicios geográficos"
+      },
+      {
+        "keyword": "consultora seo madrid",
+        "volume": 720,
+        "uso": "Landing pages comerciales"
+      }
+    ],
+    "transaccionales": [
+      {
+        "keyword": "agencia posicionamiento seo",
+        "volume": 880,
+        "uso": "Páginas de conversión directa"
+      },
+      {
+        "keyword": "agencias de posicionamiento seo",
+        "volume": 720,
+        "uso": "Landing pages de precios"
+      }
+    ],
+    "navegacionales": [
+      {
+        "keyword": "posicionamiento seo madrid",
+        "volume": 720,
+        "uso": "Páginas geográficas específicas"
+      },
+      {
+        "keyword": "posicionamiento seo valencia",
+        "volume": 590,
+        "uso": "Expansión geográfica"
+      }
+    ]
+  },
+  
+  "lsi_keywords": [
+    "google my business",
+    "seo local",
+    "posicionamiento web local",
+    "google maps",
+    "business profile",
+    "reseñas online",
+    "link building local",
+    "citas locales",
+    "ranking local",
+    "visibilidad local"
+  ],
+  
+  "people_also_ask": {
+    "preguntas_principales": [
+      "¿Cuánto cobrar por SEO local?",
+      "¿Vale la pena hacer SEO local?",
+      "¿Qué hace un SEO local?",
+      "¿Cuánto se cobra por hacer SEO?"
+    ],
+    "integracion_contenido": "Usar cada pregunta como H2 principal con respuestas optimizadas para featured snippets. Incluir datos específicos de Seobide y casos reales."
+  },
+  
+  "audiencia_objetivo": {
+    "perfil": "Propietarios de PYMEs locales y profesionales independientes",
+    "demografia": {
+      "edad": "30-50 años",
+      "ubicacion": "España (Madrid, Barcelona, Valencia principales)",
+      "tipo_negocio": "Pymes locales, franquicias, profesionales",
+      "facturacion": "50k-500k€ anuales",
+      "empleados": "1-20 personas"
+    },
+    "comportamiento_busqueda": [
+      "Buscan primero información sobre precios",
+      "Comparan múltiples agencias antes de decidir", 
+      "Valoran casos de éxito y testimonios locales",
+      "Prefieren agencias con presencia local",
+      "Quieren entender el proceso antes de contratar"
+    ],
+    "pain_points": [
+      "ROI incierto - No saben si la inversión valdrá la pena",
+      "Precios opacos - Pocas agencias muestran precios claros",
+      "Promesas vacías - Desconfianza por experiencias previas",
+      "Falta de control - No entienden qué se está haciendo",
+      "Competencia local - Necesidad urgente de destacar"
+    ],
+    "customer_journey": {
+      "awareness": "Mi negocio no aparece en Google Maps",
+      "research": "¿Qué es SEO local? + ¿Cuánto cuesta?",
+      "consideration": "Comparación de agencias locales",
+      "decision": "Evaluación de casos de éxito y precios",
+      "action": "Contacto para auditoría/presupuesto"
+    }
+  },
+  
+  "analisis_competitivo": {
+    "competidores_serp": [
+      {
+        "posicion": 1,
+        "dominio": "agenciaseolocal.es",
+        "fortaleza": "Dominio exacto match, especialización total",
+        "debilidad": "Solo SEO local, no servicios integrales"
+      },
+      {
+        "posicion": 5, 
+        "dominio": "bigseo.com",
+        "fortaleza": "Marca conocida, autoridad de dominio alta",
+        "debilidad": "SEO local como servicio secundario"
+      },
+      {
+        "posicion": 8,
+        "dominio": "dobuss.es", 
+        "fortaleza": "Agencia integral, reputación online",
+        "debilidad": "SEO local no es su foco principal"
+      }
+    ],
+    "gap_analysis": [
+      "Transparencia de precios - Solo DinoRank habla de precios",
+      "Metodología técnica - Competidores usan marketing emocional",
+      "Casos de éxito cuantificados - Falta de datos específicos",
+      "Herramientas propias - Oportunidad de diferenciación",
+      "Contenido educativo - PAA no bien respondidas"
+    ],
+    "diferenciadores_clave": [
+      "Metodología Seobide 7 Pilares documentada",
+      "Precios transparentes públicos",
+      "Auditorías técnicas gratuitas de 50+ puntos",
+      "8 años experiencia especializada",
+      "Reporting en vivo 24/7"
+    ],
+    "tecnologias_usadas": [
+      "WordPress predominante en competidores",
+      "Schema markup bien implementado por top 3",
+      "SSL y velocidad optimizada estándar",
+      "Google Analytics/Tag Manager implementado"
+    ]
+  },
+  
+  "tono_voz": {
+    "estilo": "técnico-educativo pero accesible",
+    "personalidad": "experto confiable sin arrogancia, transparente",
+    "evitar": [
+      "resultados garantizados o posición #1 asegurada",
+      "lenguaje corporativo frío tipo 'nuestros servicios'",
+      "tecnicismos sin explicación",
+      "comparaciones negativas directas con competidores"
+    ],
+    "contexto_personalizado": "Usar 'nosotros en Seobide hemos visto que...' y mencionar casos específicos sin nombres. Incluir Método Seobide 7 Pilares cuando sea relevante. Tuteo casual pero profesional con datos específicos siempre que sea posible."
+  },
+  
+  "longitud_objetivo": {
+    "min_palabras": 3000,
+    "max_palabras": 5000,
+    "tiempo_lectura": 20,
+    "justificacion": "Landing page comercial necesita contenido extenso para autoridad SEO, responder todas las PAA y posicionar múltiples keywords secundarias"
+  },
+  
+  "estructura_deseada": [
+    {
+      "seccion": "hero_section",
+      "objetivo": "Hook potente + propuesta valor única",
+      "longitud": "200-250 palabras",
+      "h1": "Agencia SEO Local | Especialistas en Posicionamiento Local | Seobide",
+      "incluir": ["keyword principal", "CTA principal", "diferenciador clave"]
+    },
+    {
+      "seccion": "que_hace_seo_local",
+      "objetivo": "Responder PAA + educación",
+      "longitud": "400-500 palabras", 
+      "h2": "¿Qué hace un experto en SEO local?",
+      "incluir": ["definición clara", "beneficios cuantificados", "Método Seobide"]
+    },
+    {
+      "seccion": "servicios_seo_local",
+      "objetivo": "Servicios específicos con diferenciación",
+      "longitud": "600-800 palabras",
+      "h2": "Servicios de SEO Local en España",
+      "incluir": ["Google Business Profile", "SEO on-page local", "link building local", "gestión reseñas"]
+    },
+    {
+      "seccion": "precios_transparentes",
+      "objetivo": "Responder PAA precios + diferenciación",
+      "longitud": "400-500 palabras",
+      "h2": "¿Cuánto cuesta el SEO local? Precios Transparentes",
+      "incluir": ["rangos precio reales", "calculadora ROI", "casos ROI"]
+    },
+    {
+      "seccion": "casos_exito",
+      "objetivo": "Proof social + credibilidad",
+      "longitud": "500-600 palabras",
+      "h2": "Casos de Éxito de SEO Local por Sectores", 
+      "incluir": ["restaurante Madrid +350%", "clínica Valencia 200 pacientes", "datos cuantificados"]
+    },
+    {
+      "seccion": "vale_la_pena",
+      "objetivo": "Responder PAA + ROI",
+      "longitud": "300-400 palabras",
+      "h2": "¿Vale la pena hacer SEO local? ROI Demostrado",
+      "incluir": ["estadísticas ROI", "comparativa inversión", "beneficios long-term"]
+    },
+    {
+      "seccion": "metodologia_seobide",
+      "objetivo": "Diferenciación metodológica",
+      "longitud": "400-500 palabras",
+      "h2": "Metodología Seobide: 7 Pilares del SEO Local",
+      "incluir": ["proceso paso a paso", "herramientas propias", "garantías proceso"]
+    },
+    {
+      "seccion": "faq_optimizada",
+      "objetivo": "Long-tail + featured snippets",
+      "longitud": "400-500 palabras",
+      "h2": "FAQ - Preguntas Frecuentes sobre SEO Local",
+      "incluir": ["PAA restantes", "preguntas técnicas", "respuestas snippet-ready"]
+    },
+    {
+      "seccion": "cta_final",
+      "objetivo": "Conversión + siguiente paso",
+      "longitud": "200-300 palabras",
+      "h2": "Contacta con Nuestros Expertos en SEO Local",
+      "incluir": ["auditoría gratis", "consulta 30min", "urgencia/escasez"]
+    }
+  ],
+  
+  "serp_features_aprovechables": {
+    "featured_snippets": "Oportunidad alta - competidores no optimizan respuestas PAA para snippets",
+    "people_also_ask": "Integrar las 4 preguntas como H2s principales con respuestas de 50-75 palabras",
+    "local_pack": "Crítico - optimizar GMB y mencionar importancia en contenido",
+    "videos": "Oportunidad multimedia - mencionar videos explicativos en metodología",
+    "imagenes": "Poca competencia visual - incluir infografías proceso y casos"
+  },
+  
+  "entidades_incluir": [
+    "Google",
+    "Google Maps", 
+    "Google Business Profile",
+    "Google My Business",
+    "Madrid",
+    "Barcelona", 
+    "Valencia",
+    "Alicante",
+    "SEMrush",
+    "Ahrefs",
+    "Search Console",
+    "Google Analytics"
+  ],
+  
+  "meta_tags": {
+    "title_template": "Agencia SEO Local | Especialistas en Posicionamiento Local | Seobide",
+    "description_template": "Agencia SEO local especializada en posicionar tu negocio en Google Maps. +150% más clientes locales garantizado. Precios transparentes desde 300€/mes. Auditoría gratis.",
+    "keywords_focus": ["agencia seo local", "posicionamiento local", "seo madrid", "google my business"]
+  },
+  
+  "cta_estrategia": {
+    "tipo": "auditoría_gratuita",
+    "texto_sugerido": "Auditoría SEO Local Gratuita - Descubre qué está impidiendo que tu negocio aparezca en Google Maps",
+    "ubicaciones": [
+      "Después de hero section",
+      "Tras sección de precios", 
+      "Final de casos de éxito",
+      "CTA final principal",
+      "Sidebar sticky"
+    ],
+    "justificacion": "Lead magnet principal de Seobide con alta conversión. Elimina fricción y permite demostrar expertise antes de venta."
+  },
+  
+  "optimizaciones_seo": {
+    "densidad_keyword_principal": "1.5%",
+    "h1_incluir_keyword": true,
+    "h2_con_keywords_secundarias": true,
+    "estructura_headings": [
+      "H1: Agencia SEO Local | Especialistas en Posicionamiento Local",
+      "H2: ¿Qué hace un experto en SEO local? (PAA)",
+      "H2: Servicios de SEO Local en España",
+      "H3: Optimización Google Business Profile",
+      "H3: SEO Local On-Page",
+      "H3: Link Building y Citas Locales", 
+      "H3: Gestión de Reseñas Online",
+      "H2: ¿Cuánto cuesta el SEO local? Precios Transparentes (PAA)",
+      "H2: Casos de Éxito de SEO Local por Sectores",
+      "H2: ¿Vale la pena hacer SEO local? ROI Demostrado (PAA)",
+      "H2: Metodología Seobide: 7 Pilares del SEO Local",
+      "H2: FAQ - Preguntas Frecuentes sobre SEO Local"
+    ],
+    "internal_links_oportunidades": [
+      "Blog casos de éxito SEO local",
+      "Guías SEO local por sectores", 
+      "Herramientas gratuitas (auditoría, calculadora ROI)",
+      "Páginas servicios por ciudades",
+      "Testimonios y reseñas clientes"
+    ],
+    "external_links_autoridad": [
+      "Google Business Profile Help Center",
+      "Estudios LocalSEOGuide",
+      "Estadísticas BrightLocal consumo local",
+      "Google Search Central documentation"
+    ],
+    "schema_markup": "LocalBusiness + ProfessionalService + Service + FAQPage",
+    "densidades_keywords": {
+      "agencia seo local": "1.5%",
+      "seo local": "2.5%", 
+      "posicionamiento local": "1%",
+      "google my business": "1%"
+    }
+  },
+  
+  "diferenciadores_contenido": {
+    "angulos_unicos": [
+      "Metodología Seobide: Los 7 Pilares del SEO Local",
+      "Precios Transparentes: Lo que realmente cuesta el SEO local",
+      "Casos Reales: De 0 a 100 clientes locales en 6 meses",
+      "Auditoría Técnica 50+ Puntos vs Competencia Básica",
+      "Reporting en Vivo 24/7 vs Informes Mensuales"
+    ],
+    "oportunidades_gap": [
+      "Calculadora ROI interactiva (no tiene nadie)",
+      "Casos de éxito con datos específicos reales",
+      "Proceso documentado paso a paso",
+      "Precios públicos y transparentes",
+      "Herramientas propias y exclusivas"
+    ],
+    "valor_añadido": [
+      "8 años experiencia documentada",
+      "Casos +350% tráfico demostrados", 
+      "Metodología propietaria probada",
+      "Transparencia total vs opacidad competencia",
+      "Enfoque educativo vs promesas vacías"
+    ]
+  },
+  
+  "datos_investigacion": {
+    "tendencias_estacionales": "Picos marzo-abril (1,900 búsquedas máximo), descenso mayo-junio (-28%), repunte septiembre",
+    "crecimiento_keywords": "SEO Local +400% crecimiento desde 2019, keywords geográficas +285% Madrid",
+    "oportunidades_emergentes": "Voice Search Local, Visual Search Google Lens, AI-powered local search",
+    "relacionadas_autocomplete": ["SEO local Madrid", "Consultor SEO local", "SEO local que es", "Contratar SEO"]
+  },
+  
+  "validacion_humana": {
+    "checkpoints": [
+      "✅ Revisar keywords secundarias relevancia vs objetivos Seobide",
+      "✅ Validar tono de voz vs contexto personal Seobide",
+      "✅ Confirmar CTAs alineados con funnel Auditoría Gratuita",
+      "✅ Verificar estructura vs intención búsqueda comercial",
+      "✅ Aprobar diferenciadores vs competencia (Bigseo, Dobuss, AgenciaSEOLocal)"
+    ],
+    "campos_editables": [
+      "contexto_personalizado: Ajustar casos específicos y metodología",
+      "cta_estrategia: Personalizar según objetivos de conversión",
+      "valor_añadido: Añadir nuevos diferenciadores únicos",
+      "longitud_objetivo: Ajustar según capacidad contenido"
+    ]
+  },
+  
+  "instrucciones_generacion": {
+    "prioridades": [
+      "OBLIGATORIO: Integrar las 4 PAA como H2s principales con respuestas snippet-ready",
+      "OBLIGATORIO: Usar estructura headings exacta especificada arriba",
+      "OBLIGATORIO: Mantener densidad 'agencia seo local' en 1.5% exacto",
+      "OBLIGATORIO: Incluir Metodología Seobide 7 Pilares como diferenciador",
+      "OBLIGATORIO: Mencionar casos reales (+350% restaurante, 200 pacientes clínica)",
+      "RECOMENDADO: Aprovechar gaps transparencia precios vs competencia"
+    ],
+    "restricciones": [
+      "Longitud: Entre 3,000 y 5,000 palabras máximo",
+      "Tono: Técnico-educativo, tuteo casual, sin promesas irreales",
+      "CTAs: Máximo 5 'Auditoría SEO Local Gratuita' distribuidos",
+      "Enlaces externos: Solo fuentes alta autoridad (Google, estudios reconocidos)"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+# Logs
+*.log
+/tmp/
+
+# Node modules
+node_modules/
+mcp-server-typescript/
+
+# Backups y temporales
+*.bak
+*.tmp
+
+# Outputs
+exports/
+*.output
+
+# OS files
+.DS_Store
+Thumbs.db

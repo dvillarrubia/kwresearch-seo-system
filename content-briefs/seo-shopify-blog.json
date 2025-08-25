@@ -1,0 +1,306 @@
+{
+  "proyecto": "seo-shopify",
+  "tipo_contenido": "blog-post",
+  "fecha_creacion": "2025-08-19",
+  "fuente_investigacion": "seo-shopify-briefing.md",
+  
+  "keyword_data": {
+    "keyword_principal": {
+      "keyword": "seo shopify",
+      "volumen": 320,
+      "dificultad": 28,
+      "cpc": 10.89,
+      "intencion": "navegacional/informacional",
+      "estacionalidad": "Pico marzo-abril (590), valle junio-julio (170)"
+    },
+    "keywords_secundarias": [
+      {"keyword": "seo para ecommerce", "volumen": 320, "dificultad": 1, "relevancia": 95},
+      {"keyword": "posicionamiento shopify", "volumen": 0, "dificultad": 0, "relevancia": 90},
+      {"keyword": "sitemaps shopify", "volumen": 90, "dificultad": 0, "relevancia": 85},
+      {"keyword": "vender en shopify", "volumen": 70, "dificultad": 6, "relevancia": 70},
+      {"keyword": "configurar seo shopify", "volumen": 0, "dificultad": 0, "relevancia": 88},
+      {"keyword": "seo shopify 2024", "volumen": 0, "dificultad": 0, "relevancia": 85}
+    ],
+    "volumen_total_cluster": 800,
+    "potencial_trafico": "800-1,200 visitas/mes",
+    "valor_estimado": "Informacional - generación leads indirecta"
+  },
+
+  "analisis_serp": {
+    "competidores_top": [
+      {
+        "posicion": 1,
+        "dominio": "shopify.com",
+        "fortalezas": ["Autoridad máxima", "Contenido oficial", "Actualizado 2024"],
+        "debilidades": ["Enfoque genérico", "No específico usuarios avanzados"],
+        "oportunidad": "Crear guía más práctica y específica con casos reales"
+      },
+      {
+        "posicion": 2,
+        "dominio": "help.shopify.com", 
+        "fortalezas": ["Documentación oficial", "Autoridad técnica"],
+        "debilidades": ["Formato ayuda", "No contenido blog atractivo"],
+        "oportunidad": "Contenido didáctico con ejemplos visuales"
+      },
+      {
+        "posicion": 3,
+        "dominio": "sdi.es",
+        "fortalezas": ["Contenido actualizado 2025", "Enfoque práctico español"],
+        "debilidades": ["Autoridad dominio menor", "Contenido básico"],
+        "oportunidad": "Superar con contenido más completo y técnico"
+      }
+    ],
+    "serp_features": ["People Also Ask", "Videos", "Related Searches"],
+    "gap_analysis": [
+      "Guía paso a paso específica para Shopify",
+      "Casos reales con métricas before/after",
+      "Herramientas y plugins específicos 2025",
+      "Troubleshooting problemas comunes",
+      "Checklist descargable implementación"
+    ]
+  },
+
+  "people_also_ask": [
+    "¿Qué es el SEO en Shopify?",
+    "¿Cuáles son los 4 pilares de un SEO?", 
+    "¿Cuánto dinero se gana en Shopify?",
+    "¿Cuánto cuesta hacer SEO?",
+    "¿Cómo configurar SEO en Shopify?",
+    "¿Qué herramientas SEO usar en Shopify?",
+    "¿Cómo optimizar productos Shopify para SEO?"
+  ],
+
+  "audiencia_objetivo": {
+    "perfil_principal": "Propietarios tiendas Shopify nivel intermedio",
+    "demograficos": {
+      "edad": "25-45 años",
+      "ubicacion": "España y Latinoamérica", 
+      "experiencia": "Ya tienen tienda funcionando",
+      "facturacion": "10K-100K€ anuales tienda online"
+    },
+    "pain_points": [
+      "Tienda Shopify con bajo tráfico orgánico",
+      "No saben optimizar productos para SEO",
+      "Competidores aparecen antes en Google",
+      "Configuración técnica SEO limitada",
+      "Dudas sobre herramientas y plugins"
+    ],
+    "customer_journey": {
+      "awareness": "Mi tienda no aparece en Google",
+      "consideration": "¿Cómo funciona el SEO en Shopify?",
+      "decision": "Implementar estrategia SEO paso a paso"
+    }
+  },
+
+  "estructura_contenido": {
+    "meta_tags": {
+      "title": "SEO en Shopify: Guía Completa 2025 | Posiciona tu Tienda Online",
+      "description": "Aprende SEO específico para Shopify. Guía paso a paso con casos reales, herramientas y técnicas avanzadas para posicionar tu tienda online en Google.",
+      "longitud_objetivo": "2500-3500 palabras"
+    },
+    "headings_estructura": [
+      {
+        "tag": "H1",
+        "texto": "SEO en Shopify: Guía Completa para Posicionar tu Tienda Online (2025)",
+        "keyword": "seo shopify"
+      },
+      {
+        "tag": "H2",
+        "texto": "¿Qué es el SEO en Shopify y por qué es diferente?",
+        "keyword": "seo shopify",
+        "paa": true
+      },
+      {
+        "tag": "H3",
+        "texto": "Limitaciones y ventajas de Shopify para SEO",
+        "keyword": "seo para ecommerce"
+      },
+      {
+        "tag": "H2", 
+        "texto": "Los 4 pilares del SEO para Shopify",
+        "keyword": "seo para ecommerce",
+        "paa": true
+      },
+      {
+        "tag": "H3",
+        "texto": "1. SEO técnico específico para Shopify",
+        "keyword": "seo tecnico shopify"
+      },
+      {
+        "tag": "H3",
+        "texto": "2. SEO on-page para productos y categorías", 
+        "keyword": "optimizar productos shopify"
+      },
+      {
+        "tag": "H3",
+        "texto": "3. Link building para tiendas ecommerce",
+        "keyword": "link building shopify"
+      },
+      {
+        "tag": "H3",
+        "texto": "4. UX y Core Web Vitals en Shopify",
+        "keyword": "velocidad shopify"
+      },
+      {
+        "tag": "H2",
+        "texto": "Configuración inicial SEO en Shopify",
+        "keyword": "configurar seo shopify"
+      },
+      {
+        "tag": "H3",
+        "texto": "Sitemaps y robots.txt en Shopify",
+        "keyword": "sitemaps shopify"
+      },
+      {
+        "tag": "H2",
+        "texto": "Optimización de productos para SEO",
+        "keyword": "optimizar productos seo"
+      },
+      {
+        "tag": "H2",
+        "texto": "SEO técnico avanzado para Shopify",
+        "keyword": "seo tecnico shopify"
+      },
+      {
+        "tag": "H2",
+        "texto": "Herramientas SEO esenciales para Shopify",
+        "keyword": "herramientas seo shopify"
+      },
+      {
+        "tag": "H2",
+        "texto": "Casos prácticos y errores comunes",
+        "keyword": "casos seo shopify"
+      },
+      {
+        "tag": "H2", 
+        "texto": "¿Cuánto cuesta hacer SEO en Shopify?",
+        "keyword": "coste seo shopify",
+        "paa": true
+      }
+    ]
+  },
+
+  "estrategia_contenido": {
+    "angulo_diferenciador": "La única guía SEO para Shopify que necesitas: desde configuración básica hasta técnicas avanzadas con ejemplos reales y resultados medibles",
+    "elementos_unicos": [
+      "Enfoque 100% Shopify-específico (no genérico ecommerce)",
+      "Casos reales con métricas antes/después",
+      "Checklist descargable de implementación", 
+      "Sección herramientas actualizadas 2025",
+      "Troubleshooting problemas comunes Shopify"
+    ],
+    "tono_voz": {
+      "estilo": "Educativo + práctico + basado en datos",
+      "caracteristicas": [
+        "Lenguaje técnico pero accesible",
+        "Ejemplos paso a paso con screenshots",
+        "Métricas y resultados concretos",
+        "Tips específicos para Shopify",
+        "Casos reales de tiendas"
+      ]
+    },
+    "ctas_estrategicos": [
+      {
+        "ubicacion": "Después introducción",
+        "texto": "Descarga Checklist SEO Shopify",
+        "tipo": "lead_magnet"
+      },
+      {
+        "ubicacion": "Medio del contenido",
+        "texto": "Auditoría SEO Gratuita para tu Shopify", 
+        "tipo": "primary"
+      },
+      {
+        "ubicacion": "Después casos prácticos",
+        "texto": "Consulta Personalizada SEO Shopify",
+        "tipo": "secondary"
+      },
+      {
+        "ubicacion": "Final del post",
+        "texto": "Implementa SEO en tu Shopify Hoy",
+        "tipo": "primary"
+      }
+    ]
+  },
+
+  "optimizacion_seo": {
+    "densidad_keywords": {
+      "seo shopify": "1.2%",
+      "seo para ecommerce": "0.8%", 
+      "posicionamiento shopify": "0.6%",
+      "lsi_keywords": ["optimizar tienda online", "configuración seo", "herramientas shopify", "posicionamiento google"]
+    },
+    "schema_markup": {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "SEO en Shopify: Guía Completa para Posicionar tu Tienda Online (2025)",
+      "articleSection": "SEO",
+      "keywords": ["seo shopify", "seo para ecommerce", "posicionamiento shopify"]
+    },
+    "enlaces_internos": [
+      {"anchor": "guía SEO ecommerce", "url": "/blog/seo-ecommerce-completo"},
+      {"anchor": "herramientas SEO", "url": "/herramientas-seo"},
+      {"anchor": "casos de estudio", "url": "/casos-exito-seo"}
+    ]
+  },
+
+  "faq_automatico": [
+    {
+      "pregunta": "¿Qué es el SEO en Shopify?",
+      "respuesta": "El SEO en Shopify es la optimización específica de tiendas online creadas en esta plataforma para mejorar su visibilidad en buscadores como Google. Incluye configuración técnica, optimización de productos, velocidad de carga y estrategias específicas para ecommerce."
+    },
+    {
+      "pregunta": "¿Cuáles son los 4 pilares del SEO para Shopify?",
+      "respuesta": "Los 4 pilares son: 1) SEO técnico (sitemaps, velocidad, estructura), 2) SEO on-page (productos, categorías, contenido), 3) Link building específico para ecommerce, y 4) UX/Core Web Vitals optimizados para conversión."
+    },
+    {
+      "pregunta": "¿Cuánto cuesta hacer SEO en Shopify?",
+      "respuesta": "El SEO para Shopify puede costar desde 500€/mes para optimización básica hasta 2,000€/mes para estrategias avanzadas. También puedes hacerlo tú mismo siguiendo guías especializadas y usando herramientas gratuitas como Google Search Console."
+    },
+    {
+      "pregunta": "¿Cómo optimizar productos Shopify para SEO?",
+      "respuesta": "Para optimizar productos en Shopify: 1) Usa keywords en títulos, 2) Escribe descripciones únicas, 3) Optimiza imágenes con ALT text, 4) Configura URLs amigables, 5) Añade schema markup de productos, y 6) Mejora la velocidad de carga."
+    }
+  ],
+
+  "recursos_adicionales": {
+    "lead_magnets": [
+      "Checklist SEO Shopify (PDF descargable)",
+      "Template auditoria SEO tienda online",
+      "Lista herramientas SEO gratuitas 2025"
+    ],
+    "contenido_visual": [
+      "Screenshots configuración SEO Shopify",
+      "Antes/después casos reales",
+      "Infografía 4 pilares SEO",
+      "Diagrama flujo optimización productos"
+    ],
+    "herramientas_mencionadas": [
+      "Google Search Console",
+      "SEO Manager by SEO Doctor",
+      "TinyIMG",
+      "Plug in SEO",
+      "Schema Plus for SEO"
+    ]
+  },
+
+  "proyeccion_resultados": {
+    "trafico_esperado": "800-1,200 visitas/mes (6-12 meses)",
+    "posicionamiento_objetivo": {
+      "seo shopify": "Top 5",
+      "seo para ecommerce": "Top 3", 
+      "posicionamiento shopify": "Top 3",
+      "long_tails": "Top 1-3"
+    },
+    "metricas_engagement": {
+      "tiempo_pagina": "6-8 minutos",
+      "bounce_rate": "<50%",
+      "ctr": "4-6%"
+    },
+    "kpis_conversion": {
+      "leads_generados": "40-80/mes",
+      "descargas_checklist": "100-200/mes",
+      "consultas_generadas": "10-20/mes"
+    }
+  }
+}

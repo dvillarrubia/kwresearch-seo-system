@@ -1,0 +1,136 @@
+{
+  "proyecto": "{PROYECTO_NOMBRE}",
+  "fecha_creacion": "{FECHA_ACTUALIZACION}",
+  "tipo_contenido": "{TIPO_CONTENIDO}",
+  "keyword_principal": "{KEYWORD_PRINCIPAL}",
+  "volume_busqueda": {VOLUMEN_PRINCIPAL},
+  "dificultad_keyword": {DIFICULTAD_PRINCIPAL},
+  "cpc_promedio": "{CPC_PRINCIPAL}€",
+  "intencion_busqueda": "{INTENCION_PRINCIPAL}",
+  
+  "keywords_secundarias": {KEYWORDS_SECUNDARIAS_ARRAY},
+  
+  "keywords_por_intencion": {
+    "informacionales": {KEYWORDS_INFORMACIONALES_ARRAY},
+    "comerciales": {KEYWORDS_COMERCIALES_ARRAY},
+    "transaccionales": {KEYWORDS_TRANSACCIONALES_ARRAY},
+    "navegacionales": {KEYWORDS_NAVEGACIONALES_ARRAY}
+  },
+  
+  "lsi_keywords": {LSI_KEYWORDS_ARRAY},
+  
+  "people_also_ask": {
+    "preguntas_principales": {PAA_PREGUNTAS_ARRAY},
+    "integracion_contenido": {PAA_INTEGRACION_INSTRUCCIONES}
+  },
+  
+  "audiencia_objetivo": {
+    "perfil": "{PERFIL_AUDIENCIA}",
+    "demografia": {DEMOGRAFIA_DATOS},
+    "comportamiento_busqueda": {COMPORTAMIENTO_BUSQUEDA_ARRAY},
+    "pain_points": {PAIN_POINTS_ARRAY},
+    "customer_journey": {CUSTOMER_JOURNEY_MAPPING}
+  },
+  
+  "analisis_competitivo": {
+    "competidores_serp": {COMPETIDORES_SERP_ARRAY},
+    "gap_analysis": {GAP_ANALYSIS_OPORTUNIDADES},
+    "diferenciadores_clave": {DIFERENCIADORES_ARRAY},
+    "tecnologias_usadas": {TECNOLOGIAS_COMPETIDORES}
+  },
+  
+  "tono_voz": {
+    "estilo": "{TONO_ESTILO}",
+    "personalidad": "{TONO_PERSONALIDAD}",
+    "evitar": {TONO_EVITAR_ARRAY},
+    "contexto_personalizado": "{CONTEXTO_PERSONAL_OPCIONAL}"
+  },
+  
+  "longitud_objetivo": {
+    "min_palabras": {MIN_PALABRAS},
+    "max_palabras": {MAX_PALABRAS},
+    "tiempo_lectura": {TIEMPO_LECTURA},
+    "justificacion": "{JUSTIFICACION_LONGITUD}"
+  },
+  
+  "estructura_deseada": {ESTRUCTURA_CONTENIDO_ARRAY},
+  
+  "serp_features_aprovechables": {
+    "featured_snippets": {FEATURED_SNIPPETS_OPORTUNIDADES},
+    "people_also_ask": {PAA_OPTIMIZACION},
+    "local_pack": {LOCAL_PACK_RELEVANCIA},
+    "videos": {VIDEO_OPORTUNIDADES},
+    "imagenes": {IMAGENES_OPORTUNIDADES}
+  },
+  
+  "entidades_incluir": {ENTIDADES_SEMANTICAS_ARRAY},
+  
+  "meta_tags": {
+    "title_template": "{META_TITLE_OPTIMIZADO}",
+    "description_template": "{META_DESCRIPTION_OPTIMIZADA}",
+    "keywords_focus": {KEYWORDS_FOCUS_ARRAY}
+  },
+  
+  "cta_estrategia": {
+    "tipo": "{CTA_TIPO}",
+    "texto_sugerido": "{CTA_TEXTO}",
+    "ubicaciones": {CTA_UBICACIONES_ARRAY},
+    "justificacion": "{CTA_JUSTIFICACION}"
+  },
+  
+  "optimizaciones_seo": {
+    "densidad_keyword_principal": "{DENSIDAD_KW_PRINCIPAL}",
+    "h1_incluir_keyword": true,
+    "h2_con_keywords_secundarias": true,
+    "estructura_headings": {ESTRUCTURA_HEADINGS},
+    "internal_links_oportunidades": {ENLACES_INTERNOS_ARRAY},
+    "external_links_autoridad": {ENLACES_EXTERNOS_ARRAY},
+    "schema_markup": "{SCHEMA_RECOMENDADO}",
+    "densidades_keywords": {DENSIDADES_KEYWORDS_OBJECT}
+  },
+  
+  "diferenciadores_contenido": {
+    "angulos_unicos": {ANGULOS_CONTENIDO_ARRAY},
+    "oportunidades_gap": {GAPS_COMPETENCIA_ARRAY},
+    "valor_añadido": {VALOR_AÑADIDO_ARRAY}
+  },
+  
+  "datos_investigacion": {
+    "tendencias_estacionales": {TENDENCIAS_ESTACIONALES},
+    "crecimiento_keywords": {CRECIMIENTO_KEYWORDS},
+    "oportunidades_emergentes": {OPORTUNIDADES_EMERGENTES},
+    "relacionadas_autocomplete": {RELATED_SEARCHES_ARRAY}
+  },
+  
+  "validacion_humana": {
+    "checkpoints": [
+      "Revisar keywords secundarias relevancia",
+      "Validar tono de voz vs contexto personal",
+      "Confirmar CTAs alineados con objetivos",
+      "Verificar estructura vs intención búsqueda",
+      "Aprobar diferenciadores vs competencia"
+    ],
+    "campos_editables": [
+      "tono_voz.contexto_personalizado",
+      "cta_estrategia",
+      "diferenciadores_contenido.valor_añadido",
+      "longitud_objetivo"
+    ]
+  },
+  
+  "instrucciones_generacion": {
+    "prioridades": [
+      "OBLIGATORIO: Integrar PAA como H2s principales",
+      "OBLIGATORIO: Usar estructura headings exacta",
+      "OBLIGATORIO: Mantener densidad keywords especificada",
+      "OBLIGATORIO: Incluir diferenciadores únicos identificados",
+      "RECOMENDADO: Aprovechar gaps de competencia"
+    ],
+    "restricciones": [
+      "No exceder longitud máxima especificada",
+      "Mantener tono de voz consistente",
+      "Incluir máximo 5 CTAs estratégicamente",
+      "Referencias solo a fuentes de alta autoridad"
+    ]
+  }
+}

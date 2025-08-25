@@ -1,0 +1,47 @@
+=== TEST CÁLCULOS REALES ===
+Proyecto: seo-shopify-test
+Archivo: contenido/seo-shopify-blog-content-improved.md
+Keywords: seo shopify,seo para ecommerce,posicionamiento shopify
+Fecha: jueves, 21 de agosto de 2025, 00:21:59 CEST
+
+COMANDO: wc -w contenido/seo-shopify-blog-content-improved.md
+RESULTADO PALABRAS:     6688
+COMANDO: grep -c -i 'seo.*shopify\|shopify.*seo' contenido/seo-shopify-blog-content-improved.md
+RESULTADO MENCIONES: 27
+CÁLCULO DENSIDAD: (27 /     6688) * 100 = .4000%
+COMANDO: Análisis de frecuencia de palabras
+COMANDO: tr ' ' '\n' < contenido/seo-shopify-blog-content-improved.md | grep -v '^$' | sort | uniq -c | sort -nr
+RESULTADO:     1576 palabras únicas identificadas
+COMANDO: Aplicando H(X) = -Σ p(xi) * log2(p(xi))
+RESULTADO ENTROPÍA: 8,8085 bits
+COMANDO: grep -i "google analytics\|ga4\|analytics 4" contenido/seo-shopify-blog-content-improved.md | wc -l
+RESULTADO: "Google_Analytics" =        2 menciones
+COMANDO: grep -i "search console\|gsc\|google search console" contenido/seo-shopify-blog-content-improved.md | wc -l
+RESULTADO: "Google_Search_Console" =       10 menciones
+COMANDO: grep -i "core web vitals\|cwv\|web vitals\|lcp\|fid\|cls" contenido/seo-shopify-blog-content-improved.md | wc -l
+RESULTADO: "Core_Web_Vitals" =        7 menciones
+COMANDO: grep -i "schema markup\|structured data\|schema\.org\|json-ld" contenido/seo-shopify-blog-content-improved.md | wc -l
+RESULTADO: "Schema_Markup" =        8 menciones
+COMANDO: grep -i "seo manager\|plug.*seo manager" contenido/seo-shopify-blog-content-improved.md | wc -l
+RESULTADO: "SEO_Manager" =        2 menciones
+COMANDO: grep -i "tinyimg\|tiny img\|tinypng" contenido/seo-shopify-blog-content-improved.md | wc -l
+RESULTADO: "TinyIMG" =        3 menciones
+COMANDO: grep -i "smart seo\|plug.*smart seo" contenido/seo-shopify-blog-content-improved.md | wc -l
+RESULTADO: "Smart_SEO" =        1 menciones
+COMANDO: grep -i "shopify plus\|plus shopify" contenido/seo-shopify-blog-content-improved.md | wc -l
+RESULTADO: "Shopify_Plus" =        0 menciones
+CÁLCULO COVERAGE: (7 / 8) * 100 = 87.00%
+CÁLCULO: Keyword score basado en densidad .4000% = 15/30
+CÁLCULO: Entity score = (87.00 / 100) * 25 = 20.0/25
+CÁLCULO: Coherence score basado en entropía 8,8085 = 12/20
+CÁLCULO: Quality score basado en     6688 palabras = 13/15
+CÁLCULO: Competitive score = 8/10
+CÁLCULO: Score final = 15 + 20.0 + 12 + 13 + 8 = 68.0
+CÁLCULO: Diversidad léxica =     1576 /     6688 = .2356
+=== SCORE FINAL CALCULADO ===
+Keyword Optimization: 15/30
+Entity Coverage: 20.0/25
+Semantic Coherence: 12/20
+Content Quality: 13/15
+Competitive Advantage: 8/10
+TOTAL: 68.0/100

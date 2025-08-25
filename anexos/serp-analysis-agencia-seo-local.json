@@ -1,0 +1,77 @@
+{
+  "keyword": "agencia seo local",
+  "fecha_analisis": "2025-08-02",
+  "total_resultados": 24,
+  "serp_features": {
+    "local_pack": {
+      "presente": true,
+      "posiciones": 6,
+      "empresas": [
+        "Local Ranking | Agencia SEO Local Madrid",
+        "Agencia SEO Local en Barcelona", 
+        "Local Max - Agencia SEO Madrid",
+        "Localmetric Agencia SEO Local",
+        "Agencia Seo en Madrid | Posicionamiento, Seo, Seo local",
+        "Agencia de Publicidad SeoyAds"
+      ]
+    },
+    "people_also_ask": {
+      "presente": true,
+      "preguntas": [
+        "¿Cuánto cobrar por SEO local?",
+        "¿Vale la pena hacer SEO local?", 
+        "¿Qué hace un SEO local?",
+        "¿Cuánto se cobra por hacer SEO?"
+      ]
+    },
+    "videos": {
+      "presente": true,
+      "cantidad": 3,
+      "fuente": "YouTube"
+    },
+    "related_searches": {
+      "presente": true,
+      "terminos": [
+        "SEO local Madrid",
+        "Consultor SEO local",
+        "SEO local que es", 
+        "Agencia SEO en Barcelona",
+        "Agencia SEO Dobuss",
+        "Rocket local",
+        "SEO local Google",
+        "Contratar SEO"
+      ]
+    }
+  },
+  "competidores_organicos": [
+    {
+      "posicion": 1,
+      "dominio": "agenciaseolocal.es",
+      "titulo": "Agencia SEO Local | 【Nº1 en posicionamiento 100% local】",
+      "descripcion": "Somos una startup tecnológica española especializada en posicionamiento SEO, Optimización de Google Business Profile y Publicidad Online.",
+      "ventaja_competitiva": "Dominio exacto match, especialización total"
+    },
+    {
+      "posicion": 5,
+      "dominio": "bigseo.com", 
+      "titulo": "▷ Agencia SEO Local | Posiciona Tu Negocio en Google ...",
+      "descripcion": "Agencia SEO Local especializada en posicionamiento web local y Google My Business. Aumenta tu visibilidad en tu zona y atrae más clientes.",
+      "ventaja_competitiva": "Marca establecida, autoridad de dominio alta"
+    },
+    {
+      "posicion": 8,
+      "dominio": "www.dobuss.es",
+      "titulo": "Agencia SEO Local - Posicionamiento en Maps", 
+      "descripcion": "Nuestros servicios de posicionamiento SEO local incluyen: Gestión de perfiles, control de reputación de marca, analítica y reporte de métricas.",
+      "ventaja_competitiva": "Agencia integral, servicios completos"
+    }
+  ],
+  "oportunidades_detectadas": [
+    "Posición #1 ocupada por especialista puro - competencia directa",
+    "Local Pack dominante - importante optimizar GMB", 
+    "PAA sin respuestas completas - oportunidad de contenido",
+    "Videos presentes - oportunidad multimedia",
+    "Competidores conocidos (Bigseo, Dobuss) posicionados pero no dominando"
+  ],
+  "dificultad_estimada": "Media - Posicionamiento top 5 factible en 3-6 meses"
+}

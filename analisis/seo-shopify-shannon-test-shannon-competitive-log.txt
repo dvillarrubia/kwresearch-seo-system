@@ -1,0 +1,6 @@
+=== TEST SHANNON COMPETITIVO ===
+Proyecto: seo-shopify-shannon-test
+Archivo: contenido/seo-shopify-blog-content-improved.md
+Keyword: seo shopify
+Fecha: jueves, 21 de agosto de 2025, 00:46:48 CEST
+

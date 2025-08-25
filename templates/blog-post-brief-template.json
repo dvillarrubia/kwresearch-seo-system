@@ -1,0 +1,214 @@
+{
+  "proyecto": "[keyword-principal]",
+  "tipo_contenido": "blog-post",
+  "fecha_creacion": "[fecha]",
+  "fuente_investigacion": "[keyword-principal]-briefing.md",
+  
+  "keyword_data": {
+    "keyword_principal": {
+      "keyword": "[keyword principal]",
+      "volumen": "[volumen]",
+      "dificultad": "[dificultad]",
+      "cpc": "[cpc]",
+      "intencion": "[navegacional/informacional/comercial]",
+      "estacionalidad": "[patrones estacionales]"
+    },
+    "keywords_secundarias": [
+      {"keyword": "[keyword 1]", "volumen": "[vol]", "dificultad": "[dif]", "relevancia": "[%]"},
+      {"keyword": "[keyword 2]", "volumen": "[vol]", "dificultad": "[dif]", "relevancia": "[%]"}
+    ],
+    "volumen_total_cluster": "[total]",
+    "potencial_trafico": "[estimación visitas/mes]",
+    "valor_estimado": "Informacional - generación leads indirecta"
+  },
+
+  "analisis_serp": {
+    "competidores_top": [
+      {
+        "posicion": 1,
+        "dominio": "[dominio]",
+        "fortalezas": ["[fortaleza 1]", "[fortaleza 2]"],
+        "debilidades": ["[debilidad 1]", "[debilidad 2]"],
+        "oportunidad": "[cómo superarlo]"
+      }
+    ],
+    "serp_features": ["People Also Ask", "Videos", "Related Searches"],
+    "gap_analysis": [
+      "[oportunidad 1: contenido específico faltante]",
+      "[oportunidad 2: casos reales con métricas]",
+      "[oportunidad 3: herramientas actualizadas]"
+    ]
+  },
+
+  "people_also_ask": [
+    "[pregunta 1 fundamental]",
+    "[pregunta 2 técnica]",
+    "[pregunta 3 práctica]",
+    "[pregunta 4 sobre costes/ROI]"
+  ],
+
+  "audiencia_objetivo": {
+    "perfil_principal": "[descripción específica del lector ideal]",
+    "demograficos": {
+      "edad": "[rango edad]",
+      "ubicacion": "[geografía principal]", 
+      "experiencia": "[nivel conocimiento]",
+      "contexto_business": "[situación empresarial]"
+    },
+    "pain_points": [
+      "[problema específico 1]",
+      "[frustración común 2]",
+      "[desafío técnico 3]"
+    ],
+    "customer_journey": {
+      "awareness": "[qué los lleva a buscar info]",
+      "consideration": "[qué evalúan/comparan]",
+      "decision": "[qué necesitan para actuar]"
+    }
+  },
+
+  "estructura_contenido": {
+    "meta_tags": {
+      "title": "[Título con keyword principal | Beneficio claro]",
+      "description": "[Descripción con valor específico y keywords naturales]",
+      "longitud_objetivo": "2500-3500 palabras"
+    },
+    "headings_estructura": [
+      {
+        "tag": "H1",
+        "texto": "[Título principal con keyword]",
+        "keyword": "[keyword principal]"
+      },
+      {
+        "tag": "H2",
+        "texto": "[Sección que responde PAA]",
+        "keyword": "[keyword secundaria]",
+        "paa": true,
+        "narrativa": "Empezar con caso específico o experiencia personal"
+      }
+    ]
+  },
+
+  "estrategia_contenido": {
+    "angulo_diferenciador": "[Lo que hace único este contenido vs competencia]",
+    "elementos_narrativos": [
+      "[Casos específicos con nombres y métricas]",
+      "[Experiencias personales del autor/experto]", 
+      "[Historias de transformación antes/después]",
+      "[Insights únicos basados en experiencia real]"
+    ],
+    "tono_voz": {
+      "estilo": "Narrativo + conversacional + basado en experiencia",
+      "caracteristicas": [
+        "Storytelling con casos reales específicos",
+        "Tono personal: 'Te voy a contar...', 'En mi experiencia...'",
+        "Transiciones fluidas entre conceptos",
+        "Preguntas directas al lector para engagement",
+        "Menos listas, más párrafos conectados"
+      ]
+    },
+    "estructura_narrativa": {
+      "introduccion": {
+        "longitud": "400-600 palabras",
+        "elementos": [
+          "Historia específica que conecta con pain point",
+          "Pregunta directa para crear identificación", 
+          "Promesa de valor basada en experiencia real",
+          "Preview de transformaciones que van a aprender"
+        ]
+      },
+      "desarrollo": {
+        "longitud": "2000-2500 palabras",
+        "elementos": [
+          "Cada H2 empieza con contexto narrativo",
+          "Casos específicos integrados en explicaciones",
+          "Transiciones que conectan naturalmente",
+          "Ejemplos antes/después con métricas reales"
+        ]
+      },
+      "conclusion": {
+        "longitud": "300-500 palabras",
+        "elementos": [
+          "Resumen de transformaciones conseguidas",
+          "Conexión emocional con journey del lector",
+          "CTA natural e integrado",
+          "Motivación final basada en posibilidad real"
+        ]
+      }
+    },
+    "ctas_estrategicos": [
+      {
+        "ubicacion": "Después introducción",
+        "texto": "[CTA lead magnet natural]",
+        "tipo": "lead_magnet",
+        "integracion": "Surge naturalmente de la historia inicial"
+      },
+      {
+        "ubicacion": "Medio del contenido",
+        "texto": "[CTA consulta/servicio]", 
+        "tipo": "primary",
+        "integracion": "Conectado con caso de éxito específico"
+      }
+    ]
+  },
+
+  "casos_especificos": [
+    {
+      "nombre": "[Nombre específico]",
+      "contexto": "[Tipo de negocio/situación]",
+      "situacion_inicial": "[Métricas antes]",
+      "desafio": "[Problema específico]", 
+      "solucion": "[Estrategia implementada]",
+      "resultado": "[Métricas después + timeframe]",
+      "leccion": "[Insight clave para el lector]"
+    }
+  ],
+
+  "optimizacion_seo": {
+    "densidad_keywords": {
+      "[keyword principal]": "1.0-1.5%",
+      "[keyword secundaria 1]": "0.6-1.0%", 
+      "[keyword secundaria 2]": "0.4-0.8%",
+      "lsi_keywords": ["[variación 1]", "[variación 2]", "[variación 3]"]
+    },
+    "integracion_natural": {
+      "keywords_en_narrativa": "Integradas en historias y casos reales",
+      "paa_en_historias": "Respondidas dentro de casos específicos",
+      "transiciones_seo": "Keywords en frases de transición naturales"
+    },
+    "schema_markup": {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "[Título del post]",
+      "articleSection": "[Categoría]",
+      "keywords": ["[kw1]", "[kw2]", "[kw3]"]
+    }
+  },
+
+  "recursos_adicionales": {
+    "lead_magnets": [
+      "[Checklist específica relacionada]",
+      "[Template/plantilla útil]",
+      "[Guía descargable complementaria]"
+    ],
+    "storytelling_assets": [
+      "Screenshots de casos reales (antes/después)",
+      "Métricas visuales de transformaciones",
+      "Quotes destacados de casos de éxito"
+    ]
+  },
+
+  "proyeccion_resultados": {
+    "engagement_esperado": {
+      "tiempo_pagina": "6-8 minutos (narrativa retiene más)",
+      "scroll_depth": ">75% (historias mantienen interés)",
+      "bounce_rate": "<45% (conexión emocional reduce rebote)",
+      "shares_comments": "Mayor participación por identificación"
+    },
+    "seo_performance": {
+      "keyword_ranking": "[Objetivos específicos]",
+      "trafico_organico": "[Proyección 6-12 meses]",
+      "lead_generation": "[Leads indirectos esperados]"
+    }
+  }
+}
