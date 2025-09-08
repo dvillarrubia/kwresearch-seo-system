@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ordenadores Reacondicionados | Hasta 70% Descuento | Garantía 2 Años</title>
+    <meta name="description" content="Compra ordenadores reacondicionados con hasta 70% descuento. Equipos revisados profesionalmente, garantía 2 años y envío gratuito. ¡Ahorra y cuida el planeta!">
+    <meta name="keywords" content="ordenadores reacondicionados, pc reacondicionados, ordenadores baratos, garantía, sostenible">
+    
+    <!-- Schema Markup -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": "Ordenadores Reacondicionados",
+        "description": "Venta de ordenadores reacondicionados con garantía y descuentos hasta 70%",
+        "provider": {
+            "@type": "Organization",
+            "name": "Tu Tienda Tech",
+            "url": "https://example.com"
+        },
+        "mainEntity": {
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "¿Qué tan bueno es un PC reacondicionado?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Los ordenadores reacondicionados ofrecen rendimiento óptimo tras ser revisados profesionalmente, reparados si necesario y probados exhaustivamente. Incluyen garantía igual que un equipo nuevo."
+                    }
+                },
+                {
+                    "@type": "Question", 
+                    "name": "¿Qué significa que un ordenador sea reacondicionado?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Un ordenador reacondicionado es un equipo previamente usado que ha pasado por un proceso profesional de revisión, limpieza, reparación y actualización para garantizar su perfecto funcionamiento."
+                    }
+                }
+            ]
+        }
+    }
+    </script>
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Arial', sans-serif; line-height: 1.6; color: #333; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        .hero { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 80px 0; text-align: center; }
+        .hero h1 { font-size: 3em; margin-bottom: 20px; }
+        .hero p { font-size: 1.3em; margin-bottom: 30px; }
+        .cta-button { background: #ff6b35; color: white; padding: 15px 30px; font-size: 1.2em; border: none; border-radius: 5px; cursor: pointer; transition: 0.3s; }
+        .cta-button:hover { background: #e55a2b; }
+        .benefits { padding: 60px 0; background: #f8f9fa; }
+        .benefits-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 40px; }
+        .benefit-card { background: white; padding: 30px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); text-align: center; }
+        .products { padding: 60px 0; }
+        .products h2 { text-align: center; margin-bottom: 50px; font-size: 2.5em; }
+        .product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .product-card { border: 1px solid #ddd; border-radius: 10px; overflow: hidden; transition: 0.3s; }
+        .product-card:hover { box-shadow: 0 8px 25px rgba(0,0,0,0.1); }
+        .product-info { padding: 20px; }
+        .price { font-size: 1.5em; color: #ff6b35; font-weight: bold; }
+        .old-price { text-decoration: line-through; color: #999; margin-left: 10px; }
+        .trust { padding: 60px 0; background: #f8f9fa; text-align: center; }
+        .trust-items { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; margin-top: 40px; }
+        .faq { padding: 60px 0; }
+        .faq h2 { text-align: center; margin-bottom: 50px; font-size: 2.5em; }
+        .faq-item { margin-bottom: 20px; border: 1px solid #ddd; border-radius: 5px; }
+        .faq-question { background: #f8f9fa; padding: 20px; cursor: pointer; font-weight: bold; }
+        .faq-answer { padding: 20px; display: none; }
+        .footer { background: #333; color: white; padding: 40px 0; text-align: center; }
+        .guarantee-badge { position: fixed; bottom: 20px; right: 20px; background: #28a745; color: white; padding: 15px; border-radius: 50px; box-shadow: 0 4px 15px rgba(0,0,0,0.2); }
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2em; }
+            .hero p { font-size: 1.1em; }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="container">
+        <h1>Ordenadores Reacondicionados con Garantía</h1>
+        <p>Ahorra hasta un <strong>70%</strong> sin comprometer calidad. Equipos revisados profesionalmente con <strong>garantía de 2 años</strong></p>
+        <button class="cta-button" onclick="scrollToProducts()">Ver Ordenadores Disponibles</button>
+        <div style="margin-top: 30px;">
+            <span style="background: rgba(255,255,255,0.2); padding: 10px 15px; border-radius: 25px; margin: 0 10px;">✅ Garantía 2 años</span>
+            <span style="background: rgba(255,255,255,0.2); padding: 10px 15px; border-radius: 25px; margin: 0 10px;">🚚 Envío 24h gratis</span>
+            <span style="background: rgba(255,255,255,0.2); padding: 10px 15px; border-radius: 25px; margin: 0 10px;">🌱 100% Sostenible</span>
+        </div>
+    </div>
+</section>
+
+<!-- Benefits Section -->
+<section class="benefits">
+    <div class="container">
+        <h2 style="text-align: center; font-size: 2.5em; margin-bottom: 20px;">¿Por Qué Elegir Ordenadores Reacondicionados?</h2>
+        <p style="text-align: center; font-size: 1.2em; color: #666; margin-bottom: 40px;">Tecnología de calidad, precios justos y compromiso ambiental</p>
+        
+        <div class="benefits-grid">
+            <div class="benefit-card">
+                <div style="font-size: 3em; margin-bottom: 20px;">💰</div>
+                <h3>Ahorro Garantizado</h3>
+                <p>Hasta <strong>70% menos</strong> que equipos nuevos. Misma calidad, precio justo. Promedio de ahorro: €800 por equipo.</p>
+            </div>
+            <div class="benefit-card">
+                <div style="font-size: 3em; margin-bottom: 20px;">🔧</div>
+                <h3>Revisión Profesional</h3>
+                <p>Cada equipo pasa por <strong>15 controles de calidad</strong>. Limpieza profunda, actualización de software y test de rendimiento.</p>
+            </div>
+            <div class="benefit-card">
+                <div style="font-size: 3em; margin-bottom: 20px;">🛡️</div>
+                <h3>Garantía Completa</h3>
+                <p><strong>2 años de garantía</strong> igual que nuevo. Soporte técnico incluido y devolución 30 días sin preguntas.</p>
+            </div>
+            <div class="benefit-card">
+                <div style="font-size: 3em; margin-bottom: 20px;">🌍</div>
+                <h3>Impacto Ambiental</h3>
+                <p>Reduces <strong>70% emisiones CO2</strong> vs comprar nuevo. Cada equipo reacondicionado evita 300kg de residuos electrónicos.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Products Section -->
+<section class="products" id="productos">
+    <div class="container">
+        <h2>Ordenadores Reacondicionados Destacados</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://via.placeholder.com/300x200/4a90e2/ffffff?text=HP+EliteDesk" alt="HP EliteDesk reacondicionado" style="width: 100%; height: 200px; object-fit: cover;">
+                <div class="product-info">
+                    <h3>HP EliteDesk 800 G3 Reacondicionado</h3>
+                    <p>Intel i5 | 8GB RAM | SSD 256GB | Windows 11</p>
+                    <p style="margin: 10px 0;">⭐⭐⭐⭐⭐ (127 opiniones)</p>
+                    <div class="price">€289 <span class="old-price">€850</span></div>
+                    <p style="color: #28a745; font-weight: bold;">✅ En stock - Envío 24h</p>
+                    <button class="cta-button" style="width: 100%; margin-top: 15px;">Ver Detalles</button>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <img src="https://via.placeholder.com/300x200/7b68ee/ffffff?text=Dell+OptiPlex" alt="Dell OptiPlex reacondicionado" style="width: 100%; height: 200px; object-fit: cover;">
+                <div class="product-info">
+                    <h3>Dell OptiPlex 7040 Reacondicionado</h3>
+                    <p>Intel i7 | 16GB RAM | SSD 512GB | Windows 11</p>
+                    <p style="margin: 10px 0;">⭐⭐⭐⭐⭐ (89 opiniones)</p>
+                    <div class="price">€459 <span class="old-price">€1.200</span></div>
+                    <p style="color: #28a745; font-weight: bold;">✅ En stock - Envío 24h</p>
+                    <button class="cta-button" style="width: 100%; margin-top: 15px;">Ver Detalles</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://via.placeholder.com/300x200/ff6b35/ffffff?text=Lenovo+ThinkCentre" alt="Lenovo ThinkCentre reacondicionado" style="width: 100%; height: 200px; object-fit: cover;">
+                <div class="product-info">
+                    <h3>Lenovo ThinkCentre M920 Reacondicionado</h3>
+                    <p>Intel i5 | 8GB RAM | SSD 256GB | Windows 11</p>
+                    <p style="margin: 10px 0;">⭐⭐⭐⭐⭐ (156 opiniones)</p>
+                    <div class="price">€329 <span class="old-price">€950</span></div>
+                    <p style="color: #28a745; font-weight: bold;">✅ En stock - Envío 24h</p>
+                    <button class="cta-button" style="width: 100%; margin-top: 15px;">Ver Detalles</button>
+                </div>
+            </div>
+        </div>
+        
+        <div style="text-align: center; margin-top: 40px;">
+            <button class="cta-button" style="font-size: 1.3em; padding: 20px 40px;">Ver Todos los Ordenadores (200+)</button>
+        </div>
+    </div>
+</section>
+
+<!-- Trust Section -->
+<section class="trust">
+    <div class="container">
+        <h2 style="font-size: 2.5em; margin-bottom: 20px;">Más de 15,000 Clientes Satisfechos</h2>
+        <p style="font-size: 1.2em; color: #666; margin-bottom: 40px;">Confianza respaldada por resultados reales</p>
+        
+        <div class="trust-items">
+            <div>
+                <div style="font-size: 3em; margin-bottom: 15px;">🏆</div>
+                <h3>96% Satisfacción</h3>
+                <p>Valoración media 4.8/5 estrellas</p>
+            </div>
+            <div>
+                <div style="font-size: 3em; margin-bottom: 15px;">⚡</div>
+                <h3>Envío Express</h3>
+                <p>24-48h a toda España gratis</p>
+            </div>
+            <div>
+                <div style="font-size: 3em; margin-bottom: 15px;">🔒</div>
+                <h3>Pago Seguro</h3>
+                <p>PayPal, tarjeta, transferencia</p>
+            </div>
+            <div>
+                <div style="font-size: 3em; margin-bottom: 15px;">📞</div>
+                <h3>Soporte 24/7</h3>
+                <p>Asistencia técnica incluida</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ Section -->
+<section class="faq">
+    <div class="container">
+        <h2>Preguntas Frecuentes sobre Ordenadores Reacondicionados</h2>
+        
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)">
+                ¿Qué tan bueno es un PC reacondicionado?
+            </div>
+            <div class="faq-answer">
+                Los ordenadores reacondicionados ofrecen un rendimiento óptimo. Cada equipo es revisado profesionalmente, reparado si es necesario y probado exhaustivamente. Incluyen la misma garantía que un equipo nuevo y han pasado controles de calidad más estrictos que muchos equipos nuevos.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)">
+                ¿Qué significa que un ordenador sea reacondicionado?
+            </div>
+            <div class="faq-answer">
+                Un ordenador reacondicionado es un equipo previamente usado que ha pasado por un proceso profesional de revisión, limpieza profunda, reparación de componentes defectuosos, actualización de software y pruebas exhaustivas para garantizar su perfecto funcionamiento. No es simplemente "segunda mano".
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)">
+                ¿Qué garantía tienen los ordenadores reacondicionados?
+            </div>
+            <div class="faq-answer">
+                Todos nuestros ordenadores reacondicionados incluyen 2 años de garantía completa, igual que un equipo nuevo. Además, ofrecemos 30 días de devolución sin preguntas y soporte técnico gratuito durante toda la garantía.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)">
+                ¿Cuánto dinero puedo ahorrar comprando reacondicionado?
+            </div>
+            <div class="faq-answer">
+                Puedes ahorrar entre 50% y 70% comparado con equipos nuevos equivalentes. Un ordenador que cuesta €1.000 nuevo, reacondicionado puede costar entre €300-500, manteniendo el mismo rendimiento y garantía.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)">
+                ¿Son seguros los ordenadores reacondicionados?
+            </div>
+            <div class="faq-answer">
+                Sí, son completamente seguros. Cada equipo pasa por un formateo completo, instalación limpia del sistema operativo, actualización de todos los drivers y software de seguridad. Además, realizamos pruebas de estrés para garantizar la estabilidad.
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="container">
+        <h3 style="margin-bottom: 20px;">¿Listo para Tu Nuevo Ordenador Reacondicionado?</h3>
+        <p style="margin-bottom: 30px;">Únete a miles de clientes satisfechos que han elegido calidad, ahorro y sostenibilidad</p>
+        <button class="cta-button" style="font-size: 1.2em; padding: 15px 30px;" onclick="scrollToProducts()">Explorar Catálogo Completo</button>
+        
+        <div style="margin-top: 40px; padding-top: 30px; border-top: 1px solid #555;">
+            <p>&copy; 2024 Tu Tienda Tech. Especialistas en ordenadores reacondicionados desde 2015.</p>
+            <p style="margin-top: 10px;">📧 info@tutientatech.com | 📞 900 123 456 | 📍 Madrid, Barcelona, Valencia</p>
+        </div>
+    </div>
+</footer>
+
+<!-- Guarantee Badge -->
+<div class="guarantee-badge">
+    <div style="text-align: center;">
+        <div style="font-size: 1.5em;">🛡️</div>
+        <div style="font-size: 0.9em; font-weight: bold;">2 AÑOS</div>
+        <div style="font-size: 0.8em;">GARANTÍA</div>
+    </div>
+</div>
+
+<script>
+function scrollToProducts() {
+    document.getElementById('productos').scrollIntoView({ behavior: 'smooth' });
+}
+
+function toggleFaq(element) {
+    const answer = element.nextElementSibling;
+    const isOpen = answer.style.display === 'block';
+    
+    // Close all FAQ answers
+    document.querySelectorAll('.faq-answer').forEach(item => {
+        item.style.display = 'none';
+    });
+    
+    // Toggle current answer
+    answer.style.display = isOpen ? 'none' : 'block';
+}
+
+// Add smooth scrolling for anchor links
+document.addEventListener('DOMContentLoaded', function() {
+    // Add loading animation
+    document.body.style.opacity = '0';
+    setTimeout(() => {
+        document.body.style.transition = 'opacity 0.5s';
+        document.body.style.opacity = '1';
+    }, 100);
+});
+</script>
+
+</body>
+</html>
